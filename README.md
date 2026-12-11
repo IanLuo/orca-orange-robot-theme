@@ -1,3 +1,3 @@
 # orca-orange-robot-theme
 
-An Orca app theme named Orange Robot, in the Hummingbird design style: charcoal ground, cream ink, signal orange accent.
+Two Orca app themes in the Hummingbird design style: Orange Robot (dark, charcoal ground, cream ink) and Orange Robot Paper (light, cream paper ground, ink text), both with a signal orange accent.

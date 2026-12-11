@@ -3,7 +3,7 @@
   "id": "orange-robot",
   "name": "Orange Robot",
   "version": "0.1.0",
-  "description": "A dark app theme with charcoal ground, warm cream ink, and a signal orange accent.",
+  "description": "App themes in cream and charcoal with a signal orange accent: Orange Robot (dark) and Orange Robot Paper (light).",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -14,6 +14,11 @@
         "id": "orange-robot",
         "title": "Orange Robot",
         "path": "themes/orange-robot.json"
+      },
+      {
+        "id": "orange-robot-paper",
+        "title": "Orange Robot Paper",
+        "path": "themes/orange-robot-paper.json"
       }
     ]
   }
