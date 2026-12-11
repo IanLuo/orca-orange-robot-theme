@@ -2,9 +2,27 @@
   "manifestVersion": 2,
   "id": "orange-robot",
   "name": "Orange Robot",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Orange Robot themes in cream and charcoal with a signal orange accent, a bundled IBM Plex Mono family, and matching terminal palettes.",
   "license": "MIT",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Orange Robot cover: charcoal blueprint grid, the title in IBM Plex Mono, and dark and light theme windows"
+  },
+  "screenshots": [
+    {
+      "path": "screenshots/orange-robot.png",
+      "alt": "Orange Robot dark theme: charcoal Orca window with the blueprint grid, chat and terminal in orange and cream",
+      "caption": "Orange Robot, dark",
+      "theme": "dark"
+    },
+    {
+      "path": "screenshots/orange-robot-paper.png",
+      "alt": "Orange Robot Paper light theme: cream Orca window with the blueprint grid, chat and terminal in ink and orange",
+      "caption": "Orange Robot Paper, light",
+      "theme": "light"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.253"
   },
