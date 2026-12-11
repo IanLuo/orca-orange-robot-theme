@@ -1,9 +1,9 @@
 {
   "manifestVersion": 2,
-  "id": "hummingbird",
-  "name": "Hummingbird",
+  "id": "orange-robot",
+  "name": "Orange Robot",
   "version": "0.1.0",
-  "description": "A dark app theme in the Hummingbird style: charcoal ground, warm cream ink, signal orange accent.",
+  "description": "A dark app theme with charcoal ground, warm cream ink, and a signal orange accent.",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -11,9 +11,9 @@
   "contributes": {
     "themes": [
       {
-        "id": "hummingbird",
-        "title": "Hummingbird",
-        "path": "themes/hummingbird.json"
+        "id": "orange-robot",
+        "title": "Orange Robot",
+        "path": "themes/orange-robot.json"
       }
     ]
   }
