@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "base": "dark",
+  "background": {
+    "path": "images/grid-dark.png",
+    "size": "tile",
+    "position": "top",
+    "opacity": 1
+  },
   "tokens": {
     "--background": "#141617",
     "--editor-surface": "#1b1d1e",

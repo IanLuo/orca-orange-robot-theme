@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "base": "light",
+  "background": {
+    "path": "images/grid-light.png",
+    "size": "tile",
+    "position": "top",
+    "opacity": 1
+  },
   "tokens": {
     "--background": "#f1ead8",
     "--editor-surface": "#f1ead8",
