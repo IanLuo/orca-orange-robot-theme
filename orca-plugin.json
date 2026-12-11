@@ -4,6 +4,7 @@
   "name": "Orange Robot",
   "version": "0.2.0",
   "description": "Orange Robot themes in cream and charcoal with a signal orange accent, a bundled IBM Plex Mono family, and matching terminal palettes.",
+  "license": "MIT",
   "engines": {
     "orca": ">=1.4.253"
   },
