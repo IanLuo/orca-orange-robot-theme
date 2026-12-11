@@ -2,10 +2,10 @@
   "manifestVersion": 2,
   "id": "orange-robot",
   "name": "Orange Robot",
-  "version": "0.1.0",
-  "description": "App themes in cream and charcoal with a signal orange accent: Orange Robot (dark) and Orange Robot Paper (light).",
+  "version": "0.2.0",
+  "description": "Orange Robot themes in cream and charcoal with a signal orange accent, a bundled IBM Plex Mono family, and matching terminal palettes.",
   "engines": {
-    "orca": ">=1.4.246"
+    "orca": ">=1.4.253"
   },
   "execution": "data",
   "contributes": {
@@ -19,6 +19,31 @@
         "id": "orange-robot-paper",
         "title": "Orange Robot Paper",
         "path": "themes/orange-robot-paper.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "IBM Plex Mono",
+        "faces": [
+          { "path": "fonts/IBMPlexMono-400-latin.woff2", "weight": "400" },
+          { "path": "fonts/IBMPlexMono-400-latin-ext.woff2", "weight": "400" },
+          { "path": "fonts/IBMPlexMono-500-latin.woff2", "weight": "500" },
+          { "path": "fonts/IBMPlexMono-500-latin-ext.woff2", "weight": "500" },
+          { "path": "fonts/IBMPlexMono-600-latin.woff2", "weight": "600" },
+          { "path": "fonts/IBMPlexMono-600-latin-ext.woff2", "weight": "600" }
+        ]
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "orange-robot-terminal",
+        "title": "Orange Robot Terminal",
+        "path": "terminal-themes/orange-robot.json"
+      },
+      {
+        "id": "orange-robot-paper-terminal",
+        "title": "Orange Robot Paper Terminal",
+        "path": "terminal-themes/orange-robot-paper.json"
       }
     ]
   }
